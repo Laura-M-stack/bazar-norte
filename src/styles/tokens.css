@@ -1,0 +1,111 @@
+/* Bazar Norte: tokens de diseno.
+   Acento: naranja quemado 700 (#c2410c) en claro y naranja 400 en oscuro. Neutros calidos.
+   Pares de texto verificados con contraste AA (4.5:1 texto, 3:1 componentes). */
+:root {
+  color-scheme: light;
+
+  --paper: #faf8f5;
+  --surface: #ffffff;
+  --surface-2: #f2ede6;
+  --ink: #221d19;
+  --ink-soft: #5a5047;
+  --line: #e6ded4;
+  --line-strong: #8a7d70;
+  --accent: #c2410c;
+  --accent-hover: #9a3412;
+  --on-accent: #ffffff;
+  --accent-soft: #ffedd5;
+  --accent-ink: #9a3412;
+  --ok-bg: #e3f2d9;
+  --ok-fg: #2f6a1c;
+  --warn-bg: #fcefc9;
+  --warn-fg: #7a4f00;
+  --danger-bg: #fbe1e0;
+  --danger-fg: #a12a2a;
+  --info-bg: #e0eaf8;
+  --info-fg: #1f4e8c;
+  --neutral-bg: #ece6de;
+  --neutral-fg: #5a5047;
+  --focus: #221d19;
+  --shadow: 0 1px 2px rgba(34, 29, 25, 0.06), 0 6px 20px rgba(34, 29, 25, 0.05);
+  --shadow-lg: 0 20px 50px rgba(34, 29, 25, 0.18);
+
+  --font-display: 'Schibsted Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Public Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+}
+
+:root[data-tema='oscuro'] {
+  color-scheme: dark;
+  --paper: #141110;
+  --surface: #1e1a18;
+  --surface-2: #27221f;
+  --ink: #f1ebe5;
+  --ink-soft: #b5a99d;
+  --line: #39322d;
+  --line-strong: #8a7d70;
+  --accent: #fb923c;
+  --accent-hover: #fdba74;
+  --on-accent: #2a1105;
+  --accent-soft: #3b1d0a;
+  --accent-ink: #fdba74;
+  --ok-bg: #1c3314;
+  --ok-fg: #9bd47f;
+  --warn-bg: #3a2b07;
+  --warn-fg: #f0c365;
+  --danger-bg: #3f1717;
+  --danger-fg: #f29a98;
+  --info-bg: #14283f;
+  --info-fg: #8db8f0;
+  --neutral-bg: #2c2622;
+  --neutral-fg: #b5a99d;
+  --focus: #f1ebe5;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 20px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema='claro']) {
+    color-scheme: dark;
+    --paper: #141110;
+    --surface: #1e1a18;
+    --surface-2: #27221f;
+    --ink: #f1ebe5;
+    --ink-soft: #b5a99d;
+    --line: #39322d;
+    --line-strong: #8a7d70;
+    --accent: #fb923c;
+    --accent-hover: #fdba74;
+    --on-accent: #2a1105;
+    --accent-soft: #3b1d0a;
+    --accent-ink: #fdba74;
+    --ok-bg: #1c3314;
+    --ok-fg: #9bd47f;
+    --warn-bg: #3a2b07;
+    --warn-fg: #f0c365;
+    --danger-bg: #3f1717;
+    --danger-fg: #f29a98;
+    --info-bg: #14283f;
+    --info-fg: #8db8f0;
+    --neutral-bg: #2c2622;
+    --neutral-fg: #b5a99d;
+    --focus: #f1ebe5;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 20px rgba(0, 0, 0, 0.25);
+    --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+  }
+}
